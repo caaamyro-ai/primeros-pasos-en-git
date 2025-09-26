@@ -1,5 +1,13 @@
+git config --global user.name 
+git config --global user.email
+
 git init -> iniciar un repositorio en un proyecto
 git status -> visualizar tus cambios dentro del proyecto
 git add nombre_archivo.extension -> agrega el archiov a staged solo el archiov
 git add . -> te agregara todos los archivos 
 git commit -m "first commit"
+git log -> visualizar todos los commits que se hayan hecho 
+git branch dev -> nos va a crear una nueva rama 
+git branch -> visualizar todas las ramas que hay en el repositorio
+git checkout nombre_ rama -> para cambair la rmaa en la que estamos trabajndo 
+git checkout -B qa -> crea una nueva rama y ademas te la cambia 
