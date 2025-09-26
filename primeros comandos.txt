@@ -11,3 +11,5 @@ git branch dev -> nos va a crear una nueva rama
 git branch -> visualizar todas las ramas que hay en el repositorio
 git checkout nombre_ rama -> para cambair la rmaa en la que estamos trabajndo 
 git checkout -B qa -> crea una nueva rama y ademas te la cambia 
+
+git merge nombre_rama -> traerse, combinar los cambios de nombre_rama
