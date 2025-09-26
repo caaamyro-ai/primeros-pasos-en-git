@@ -1,0 +1,5 @@
+git init -> iniciar un repositorio en un proyecto
+git status -> visualizar tus cambios dentro del proyecto
+git add nombre_archivo.extension -> agrega el archiov a staged solo el archiov
+git add . -> te agregara todos los archivos 
+git commit -m "first commit"
